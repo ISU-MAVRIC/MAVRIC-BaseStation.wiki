@@ -9,12 +9,10 @@ winget install CoreyButler.NVMforWindows
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
 ```
 
-## Install Node 18.18.2
+## Install and use Node 18.18.2
 ```
 nvm install 18.18.2
 ```
-
-### Select Node 18.18.2
 ```
 nvm use 18.18.2
 ```
